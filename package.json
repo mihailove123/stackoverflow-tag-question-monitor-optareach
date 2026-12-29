@@ -1,0 +1,19 @@
+{
+  "name": "stackoverflow-tag-question-monitor-optareach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monitor OptaReach tracked-search results and route them to a local review queue.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
